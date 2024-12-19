@@ -1,6 +1,6 @@
 # Sistema de stamina
 
-🔗 **Aqui você irá encontrar todas as exports disponíveis no sistema de cinto!**
+🔗 **Aqui você irá encontrar todas as exports disponíveis no sistema de stamina!**
 
 
 ### wortex_stamina
