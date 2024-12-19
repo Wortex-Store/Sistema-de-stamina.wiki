@@ -9,7 +9,7 @@
 
 -- Apenas server-side
 
-exports['wortex_stamina']:setStamina( player, value ) -- setar/remover stamina em um player.
+exports['wortex_stamina']:setStamina( player, value ) -- setar/remover stamina em um player. (value é um numero [boolean value])
 
 -- Exemplo de uso:
 
